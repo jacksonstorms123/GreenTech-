@@ -29,8 +29,6 @@ Collect and visualize environmental data.
 
 Compare automated watering with manual watering.
 
-Future weeks: Sensor integration and automated watering.
-
 Technologies
 
 Python
